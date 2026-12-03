@@ -28,7 +28,7 @@ document.querySelector("#play").addEventListener("click",
 		video.play();
 		console.log("Play Video");
 		video.volume = slider.value / 100;
-		document.querySelector("#volume").textContent = "Volume is: " + `${slider.value}%`;
+		document.querySelector("#volume").textContent = `${slider.value}%`;
 	}
 
 )
