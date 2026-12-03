@@ -90,6 +90,15 @@ document.querySelector("#mute").addEventListener("click",
 
 )
 
+document.querySelector("#slider").addEventListener("change",
+
+	function() {
+		video.volume = slider.value / 100;
+		document.querySelector("#volume").textContent = `${slider.value}%`;
+	}
+
+)
+
 document.querySelector("#vintage").addEventListener("click",
 
 	function() {
